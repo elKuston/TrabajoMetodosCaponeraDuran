@@ -14,7 +14,7 @@ from PyQt6.QtGui import QDoubleValidator, QFont, QAction
 from modelo import Modelo
 from PyQt6.QtWidgets import (QMainWindow, QPushButton, QHBoxLayout, QWidget, QVBoxLayout,
                              QLabel, QComboBox, QMessageBox, QLineEdit, QScrollArea,
-                             QSizePolicy, QFileDialog)
+                             QSizePolicy, QFileDialog, QDialog, QFormLayout, QDialogButtonBox)
 import pyqtgraph as pg
 
 
